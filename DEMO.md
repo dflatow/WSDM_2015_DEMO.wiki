@@ -1,4 +1,4 @@
-# A Toy Example for the paper "On the Accuracy of Hyper-local Geotagging of Social Media Content"
+# A toy example for the paper: "On the Accuracy of Hyper-local Geotagging of Social Media Content"
 
 To run enter the demo you need to have IPython notebook and pandas installed
 
