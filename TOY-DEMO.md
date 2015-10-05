@@ -1,6 +1,6 @@
 # A toy example for the paper: "On the Accuracy of Hyper-local Geotagging of Social Media Content"
 
-You can find the paper [here](https://github.com/dflatow/WSDM_2015_DEMO/blob/master/wsdm073-flatow.pdf)
+You can find the paper [here](http://dl.acm.org/citation.cfm?doid=2684822.2685296)
 
 To run the demo you need to have [IPython notebook](http://ipython.org/install.html) and [pandas](http://pandas.pydata.org/pandas-docs/stable/install.html) installed
 
